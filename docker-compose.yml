@@ -1,0 +1,24 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: treasury
+      POSTGRES_PASSWORD: treasury
+      POSTGRES_DB: treasury
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://treasury:treasury@db:5432/treasury
+      STORAGE_PATH: /app/storage
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage
+volumes:
+  pg_data:
