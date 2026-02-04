@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+  <p:FatturaElettronicaHeader>
+    <p:CedentePrestatore>
+      <p:DatiAnagrafici>
+        <p:IdFiscaleIVA>
+          <p:IdPaese>IT</p:IdPaese>
+          <p:IdCodice>12345678901</p:IdCodice>
+        </p:IdFiscaleIVA>
+        <p:Anagrafica>
+          <p:Denominazione>Supplier SRL</p:Denominazione>
+        </p:Anagrafica>
+      </p:DatiAnagrafici>
+    </p:CedentePrestatore>
+    <p:CessionarioCommittente>
+      <p:DatiAnagrafici>
+        <p:IdFiscaleIVA>
+          <p:IdPaese>IT</p:IdPaese>
+          <p:IdCodice>98765432109</p:IdCodice>
+        </p:IdFiscaleIVA>
+        <p:Anagrafica>
+          <p:Denominazione>Cliente SPA</p:Denominazione>
+        </p:Anagrafica>
+      </p:DatiAnagrafici>
+    </p:CessionarioCommittente>
+  </p:FatturaElettronicaHeader>
+  <p:FatturaElettronicaBody>
+    <p:DatiGenerali>
+      <p:DatiGeneraliDocumento>
+        <p:Data>2024-09-01</p:Data>
+        <p:Numero>INV-2024-01</p:Numero>
+        <p:Divisa>EUR</p:Divisa>
+        <p:ImportoTotaleDocumento>1500.00</p:ImportoTotaleDocumento>
+      </p:DatiGeneraliDocumento>
+    </p:DatiGenerali>
+    <p:DatiBeniServizi>
+      <p:DettaglioLinee>
+        <p:Descrizione>Servizi consulenza</p:Descrizione>
+        <p:Quantita>1</p:Quantita>
+        <p:PrezzoUnitario>1500.00</p:PrezzoUnitario>
+        <p:PrezzoTotale>1500.00</p:PrezzoTotale>
+      </p:DettaglioLinee>
+    </p:DatiBeniServizi>
+    <p:DatiPagamento>
+      <p:DettaglioPagamento>
+        <p:DataScadenzaPagamento>2024-10-01</p:DataScadenzaPagamento>
+      </p:DettaglioPagamento>
+    </p:DatiPagamento>
+  </p:FatturaElettronicaBody>
+</p:FatturaElettronica>

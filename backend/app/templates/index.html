@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budget di Tesoreria</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .card { border: 1px solid #ddd; padding: 1rem; border-radius: 6px; max-width: 600px; }
+    label { display: block; margin-top: 1rem; }
+    button { margin-top: 1rem; padding: 0.5rem 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Budget di Tesoreria</h1>
+  <div class="card">
+    <p>Carica PDF, XML FatturaPA o CSV bancario. Verifica lo stato di import e lancia le esportazioni per Power BI.</p>
+    <form action="/imports" method="post" enctype="multipart/form-data">
+      <label for="file">File da importare</label>
+      <input type="file" id="file" name="file" required />
+      <button type="submit">Importa</button>
+    </form>
+  </div>
+  <h2>Endpoint principali</h2>
+  <ul>
+    <li><a href="/health">/health</a></li>
+    <li><a href="/imports">/imports</a></li>
+    <li><a href="/forecast">/forecast</a></li>
+    <li><a href="/exports">/exports</a></li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,3 @@
+date,amount,direction,counterparty,description
+2024-09-10,250.00,inbound,Cliente SPA,Incasso
+2024-09-15,100.00,outbound,Fornitore SRL,Pagamento
